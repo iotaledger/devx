@@ -11,9 +11,12 @@ The main responsibilities of DevX are:
 
 ## DevX Notes
 
-Internal discussions can be found [here](https://www.notion.so/Developer-Experience-Wiki-bf7f4d6219fe408f9e6d323d2e2ab66e) 
+Internal discussions can be found [here](https://www.notion.so/Developer-Experience-Wiki-bf7f4d6219fe408f9e6d323d2e2ab66e)
 
 ## Wiki 
 
 Most information about processes etc can be found in the [wiki](wiki)
 
+## IOTA Supply Chain Demo
+
+This demo showcases a basic supply chain tracking system using IOTA.  More information will be added soon.
